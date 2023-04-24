@@ -14,10 +14,11 @@ A surveillance bot is used by armed forces to perform surveillance on a region w
 * They can be used during natural disasters to locate and rescue the victims/survivors.
 
 ## Features of the Surveillance bot
+
 A good surveillance bot should typically have the following features:
 
 * Good quality and low latency broadcast of the surveillance zone.
 * Fast responses to commands issued by the controller.
 * Has a good speed
 * Is capable of moving without much difficulty even in harsh terrains
-* Has a 
+* Has a camouflage to avoid detection.
