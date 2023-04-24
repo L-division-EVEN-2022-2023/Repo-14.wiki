@@ -14,3 +14,11 @@ https://youtu.be/aGMzEUe8LzM --- Has a controlled camera
 https://www.youtube.com/watch?v=uSli_6lyTyQ
 
 https://www.youtube.com/watch?v=m9x0AWHQvkg
+
+https://www.ijert.org/military-surveillance-and-deployment-robot
+
+https://www.researchgate.net/publication/301443618_Arduino_controlled_war_field_spy_robot_using_night_vision_wireless_camera_and_Android_application
+https://www.youtube.com/watch?v=6mDxavd1R-4
+
+
+
