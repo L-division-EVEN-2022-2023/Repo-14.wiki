@@ -27,3 +27,18 @@ https://www.youtube.com/watch?v=pD2VFKUlWC8
 https://www.youtube.com/watch?v=KHyLmEvtQKc
 
 
+### Premabai
+ https://youtu.be/aGMzEUe8LzM
+
+ https://youtu.be/Wfpvj9KlEMs
+
+ https://www.ijert.org/military-surveillance-and-deployment-robot
+
+ https://www.ijarsct.co.in/Paper5532.pdf
+
+ https://www.researchgate.net/publication/359369238_Military_Robot_for_Reconnaissance_and_Surveillance_using_Image_Processing
+
+
+
+
+
