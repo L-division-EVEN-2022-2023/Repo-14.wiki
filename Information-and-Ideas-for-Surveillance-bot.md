@@ -1,4 +1,4 @@
-#A collection of ideas collected for designing and implementing the bot:
+# A collection of ideas collected for designing and implementing the bot:
 
 ### Harish:
 
