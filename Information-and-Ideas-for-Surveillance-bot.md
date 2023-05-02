@@ -8,6 +8,8 @@ https://youtu.be/Fx8-Mnk4sTo --- Includes Step by Step instructions
 
 https://youtu.be/aGMzEUe8LzM --- Has a controlled camera
 
+https://www.youtube.com/watch?v=i6aAgBIqS2c --- steering mechanism
+
 
 ### Nidhi
 
