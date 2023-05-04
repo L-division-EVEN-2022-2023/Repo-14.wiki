@@ -4,7 +4,7 @@
 
 Welcome to EE Project
 <p align = "center">
-![image](https://user-images.githubusercontent.com/131127276/234046238-1dad4413-2e5b-42ad-9a3e-7d389d7d9916.png)
+<img src = "https://user-images.githubusercontent.com/131127276/234046238-1dad4413-2e5b-42ad-9a3e-7d389d7d9916.png">
 </p>
 
 |SL.NO|STUDENT NAME|STUDENT USN|ROLL  NO|PHONE NO|
