@@ -44,6 +44,17 @@
 
 ## 3D Model:
 
+![Screenshot 2023-05-30 080833](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/158a2183-b0a2-4082-8a35-6e3ee8276264)
+![Screenshot 2023-05-30 080857](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/1bdb1ea0-790a-45a1-8c8d-c727e84ee568)
+![Screenshot 2023-05-30 080845](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/61e86628-5a15-42e6-9ed4-4b372f53afc0)
+![Screenshot 2023-05-30 080910](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/ad20cce0-a325-44e2-bf13-22aaf4866a7d)
+![Screenshot 2023-05-30 075150](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/ba7bb76d-f31d-47e9-a8b5-8c32d35c4ad1)
+![Screenshot 2023-05-30 075222](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/8eb013a2-d236-4205-a11e-becbb4fab0e7)
 
+
+
+![Screenshot 2023-05-30 080934](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/5f8b13af-6d6b-4bcd-aaa3-dd49e0760cd3)
+![Screenshot 2023-05-30 080942](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9d44e9a7-c4bf-477f-83a3-1640a6be7a34)
+![Screenshot 2023-05-30 080951](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9e0c14a5-58bc-4c68-86d9-8fa71c522660)
 
 
