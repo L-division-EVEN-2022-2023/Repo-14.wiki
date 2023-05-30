@@ -38,5 +38,12 @@
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/abf87eb1-f408-454d-8e89-6e3ea1df0d5f)
 
+## Circuit Diagram:
+
+![Web capture_29-5-2023_165618_www circuito io jpeg](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/921a7ee5-52ed-48c8-ae2a-b8b90856face)
+
+## 3D Model:
+
+
 
 
