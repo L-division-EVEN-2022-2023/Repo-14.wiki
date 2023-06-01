@@ -62,4 +62,4 @@
 ### camera working flowchart
 ![cameraflowchar](https://i.ibb.co/m9HXDB2/cameraflowchart.png)
 ### torch flowchart
-![orchflowchar](https://i.ibb.co/6PGCxnp/torchflowchart.png)
+![torchflowchart](https://i.ibb.co/6PGCxnp/torchflowchart.png)
