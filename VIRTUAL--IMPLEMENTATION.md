@@ -63,3 +63,5 @@
 ![cameraflowchar](https://i.ibb.co/m9HXDB2/cameraflowchart.png)
 ### torch flowchart
 ![torchflowchart](https://i.ibb.co/6PGCxnp/torchflowchart.png)
+### IR sensor 
+![irsens](https://i.ibb.co/fNg86WK/irsensorflowchart.png)
