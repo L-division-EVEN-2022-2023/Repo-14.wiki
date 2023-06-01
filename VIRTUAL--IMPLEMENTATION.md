@@ -60,4 +60,4 @@
 ### MOVEMENT FLOWCHART
 ![movement](https://i.ibb.co/hMMj3LG/MOVEMENTFLOWCHART.png)
 ### camera flowchart
-https://i.ibb.co/m9HXDB2/cameraflowchart.png
+![camera](https://ibb.co/zXS7n5B)
