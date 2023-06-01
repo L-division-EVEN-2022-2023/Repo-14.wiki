@@ -59,4 +59,9 @@
 
 ### MOVEMENT FLOWCHART
 ![movement](https://i.ibb.co/hMMj3LG/MOVEMENTFLOWCHART.png)
+### camera working flowchart
 ![cameraflowchar](https://i.ibb.co/m9HXDB2/cameraflowchart.png)
+### torch flowchart
+![torchflowchart](file:///D:/OneDrive/Desktop/torchflowchart.png)
+### IR sensor object detection
+![irsensor](file:///D:/OneDrive/Desktop/irsensorflowchart.png)
