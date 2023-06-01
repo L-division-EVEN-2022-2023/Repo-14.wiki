@@ -1,4 +1,4 @@
-[https://ibb.co/zXS7n5B](movement)# BILL OF MATERIALS
+# BILL OF MATERIALS
 |Sl.no|Part name|Name of the consumable|Specification|Qty|Fabrication process if needed|
 |-----|---------|----------------------|-------------|---|-----------------------------|
 |01|chassis|Acrylic sheet|177.8mm*254mm*75mm|3|Laser cutting and bending|
