@@ -27,15 +27,25 @@
 
 ## 2D DRAWING
 
+### Chassis
 ![IMG_20230529_194333](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/ebe8b210-856b-43ae-b3c3-211f47a4e35d)
 
+### Frame
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/f197b094-2268-4f8a-a026-04b862c007b2)
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/7d6bda41-cc62-41da-bc30-4cd5bdc49cb6)
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/35df432f-152f-4605-9a8d-68cc3cbb0ae0)
 
+### Rear Axle and Frame lid
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/b07126b2-9d8c-4703-afbd-eff0f409d52c)
+
+### Parts for steering mechanism
+![WhatsApp Image 2023-06-02 at 13 15 10](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/21422f95-ce85-4255-b6aa-e08c65d2b07b)
+![WhatsApp Image 2023-06-02 at 13 15 38](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/2010acaa-6900-49cb-ad0a-6bb460c4dc21)
+
+
+
 
 ![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127908/abf87eb1-f408-454d-8e89-6e3ea1df0d5f)
 
