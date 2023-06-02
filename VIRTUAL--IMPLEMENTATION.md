@@ -86,9 +86,12 @@
 
 
 
-![Screenshot 2023-05-30 080934](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/5f8b13af-6d6b-4bcd-aaa3-dd49e0760cd3)
-![Screenshot 2023-05-30 080942](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9d44e9a7-c4bf-477f-83a3-1640a6be7a34)
-![Screenshot 2023-05-30 080951](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9e0c14a5-58bc-4c68-86d9-8fa71c522660)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/2ebfb430-fba6-4ab3-8254-7866ccbe6c05)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/ce498868-0399-4d2b-b055-495626ab29b5)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/ff373cb1-b9ad-41d7-b64e-b5d77a3cb419)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/7b579d4b-5a1b-4e77-a01b-53eb92a76b58)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/e3c696cf-2d7f-45f3-a28b-d8c68977fe0a)
+
 
 ### Movement 
 ![movement](https://i.ibb.co/hMMj3LG/MOVEMENTFLOWCHART.png)
