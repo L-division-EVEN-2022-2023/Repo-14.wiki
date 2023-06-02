@@ -51,7 +51,24 @@
 
 ## Circuit Diagram:
 
+### Camera Subsystem:
+![Screenshot 2023-06-02 134729](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/6f7a3960-ef67-4ce3-add2-9877816adc66)
+
+### Movement Subsystem:
+![motors](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9473a6fd-48d9-48ef-b73e-c3dbd4864cfc)
+
+### IR sensor:
+![pir sensor](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/fd97ce9c-533f-4399-838e-6125cda2d006)
+
+### Torch:
+![led](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/384689c9-b7b0-47f3-8748-f5d8f460fb28)
+
+
+
+### Assembly
 ![Web capture_29-5-2023_165618_www circuito io jpeg](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/921a7ee5-52ed-48c8-ae2a-b8b90856face)
+
+
 
 
 ## 3D Model:
@@ -69,11 +86,14 @@
 ![Screenshot 2023-05-30 080942](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9d44e9a7-c4bf-477f-83a3-1640a6be7a34)
 ![Screenshot 2023-05-30 080951](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9e0c14a5-58bc-4c68-86d9-8fa71c522660)
 
-### MOVEMENT FLOWCHART
+### Movement 
 ![movement](https://i.ibb.co/hMMj3LG/MOVEMENTFLOWCHART.png)
-### camera working flowchart
+
+### Camera Working Flowchart
 ![cameraflowchar](https://i.ibb.co/m9HXDB2/cameraflowchart.png)
-### torch flowchart
+
+### Torch flowchart
 ![torchflowchart](https://i.ibb.co/6PGCxnp/torchflowchart.png)
+
 ### IR sensor 
 ![irsensorflowchart](https://i.ibb.co/fNg86WK/irsensorflowchart.png)
