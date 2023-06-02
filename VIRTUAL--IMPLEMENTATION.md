@@ -57,7 +57,7 @@
 ### Movement Subsystem:
 ![motors](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/9473a6fd-48d9-48ef-b73e-c3dbd4864cfc)
 
-### IR sensor:
+### PIR sensor:
 ![pir sensor](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/fd97ce9c-533f-4399-838e-6125cda2d006)
 
 ### Torch:
@@ -95,5 +95,5 @@
 ### Torch flowchart
 ![torchflowchart](https://i.ibb.co/6PGCxnp/torchflowchart.png)
 
-### IR sensor 
+### PIR sensor 
 ![irsensorflowchart](https://i.ibb.co/fNg86WK/irsensorflowchart.png)
