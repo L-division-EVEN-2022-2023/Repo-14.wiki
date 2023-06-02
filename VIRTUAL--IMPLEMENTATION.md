@@ -77,6 +77,10 @@
 ![Screenshot 2023-05-30 080857](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/1bdb1ea0-790a-45a1-8c8d-c727e84ee568)
 ![Screenshot 2023-05-30 080845](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/61e86628-5a15-42e6-9ed4-4b372f53afc0)
 ![Screenshot 2023-05-30 080910](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/ad20cce0-a325-44e2-bf13-22aaf4866a7d)
+![image](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127276/300f04c7-0d8b-4490-95d6-cbefd6e1268a)
+<img width="368" alt="wheel" src="https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/131127276/ec870a19-6f7e-4a86-b252-8d6d2c487fe6">
+
+
 ![Screenshot 2023-05-30 075150](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/ba7bb76d-f31d-47e9-a8b5-8c32d35c4ad1)
 ![Screenshot 2023-05-30 075222](https://github.com/L-division-EVEN-2022-2023/Repo-14/assets/130486768/8eb013a2-d236-4205-a11e-becbb4fab0e7)
 
